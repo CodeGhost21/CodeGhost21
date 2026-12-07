@@ -22,3 +22,5 @@ clusters they run on.
 1,000+ pull requests across 40+ repositories, shipping from the agent core all the way to production infrastructure.
 
 📍 India (IST)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anikethpanchidi/)
